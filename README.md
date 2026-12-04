@@ -41,7 +41,7 @@ Turning a draft into a branded, skimmable PDF.
 
 Tightening a draft or reworking an existing ebook for a new audience.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Manuscript Rewrite that restructures, retones, translates, or expands an existing Word, Markdown, or text draft while keeping the original.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#manuscript-rewrite) - Manuscript Rewrite that restructures, retones, translates, or expands an existing Word, Markdown, or text draft while keeping the original.
 - [Hemingway Editor](https://hemingwayapp.com/) - Readability checker that flags dense sentences, a good fit for skimmable guides.
 - [Grammarly](https://www.grammarly.com/) - Grammar, tone, and clarity suggestions.
 
@@ -49,7 +49,7 @@ Tightening a draft or reworking an existing ebook for a new audience.
 
 Getting the files your readers will open on phones, tablets, and e-readers.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Downloads each finished ebook as Word, EPUB, and Markdown.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#your-author-workspace) - Downloads each finished ebook as Word, EPUB, and Markdown.
 - [Reedsy Studio](https://reedsy.com/studio) - Free writing and formatting studio with EPUB and print-ready PDF export.
 - [Pandoc](https://pandoc.org/) - Open-source converter between Markdown, Word, EPUB, and PDF.
 - [Calibre](https://calibre-ebook.com/) - Open-source ebook manager and converter for checking EPUB files before delivery.
@@ -58,7 +58,7 @@ Getting the files your readers will open on phones, tablets, and e-readers.
 
 The 3D cover image on an opt-in page often does more selling than the copy.
 
-- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/) - Generates an original cover for every book plus a short 10-second trailer video with caption for social posts.
+- ⭐ [ImagineYourBook](https://www.imagineyourbook.com/#landingCoverLanesTitle) - Generates an original cover for every book plus a short 10-second trailer video with caption for social posts.
 - [BookBrush](https://bookbrush.com/) - Author graphics studio for covers, 3D mockups, and animated ads.
 - [Placeit](https://placeit.net/) - Mockup generator for ebook covers on tablets, phones, and printed books.
 - [Canva](https://www.canva.com/) - Templates for covers, social graphics, and opt-in page images.
