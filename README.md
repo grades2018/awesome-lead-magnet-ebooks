@@ -108,6 +108,7 @@ Segmenting readers so each one gets the right guide.
 - [Awesome AI Novel Editors](https://github.com/grades2018/awesome-ai-novel-editors) - Manuscript rewrite, line editing, and critique for novels.
 - [Awesome Memoir Writing Tools](https://github.com/grades2018/awesome-memoir-writing-tools) - Turning memories and interviews into a finished memoir.
 - [Awesome Markdown to Book](https://github.com/grades2018/awesome-markdown-to-book) - Building EPUB and PDF ebooks from Markdown files.
+- [Awesome Book Trailer Tools](https://github.com/grades2018/awesome-book-trailer-tools) - Tools for book trailers, BookTok and Reels clips, and short promo videos for authors.
 
 ## Contributing
 
